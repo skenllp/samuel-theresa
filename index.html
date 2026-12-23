@@ -918,6 +918,48 @@
       font-size: clamp(42px, 10vw, 80px);
     }
 
+    /* phones: hero text sits higher and the scroll cue drops to the bottom,
+       leaving the couple illustration clear */
+    @media (max-width: 600px) {
+      .hero {
+        justify-content: flex-start;
+        padding-top: 2svh;
+        padding-bottom: 40px;
+      }
+
+      .hero-cross {
+        margin-bottom: 0;
+      }
+
+      .hero-names {
+        margin: 18px 0 8px;
+      }
+
+      .hero-date {
+        letter-spacing: 0.22em;
+      }
+
+      .hero-tag {
+        margin-top: 14px;
+      }
+
+      .hero .scroll-cue {
+        margin-top: auto;
+        padding-top: 16px;
+      }
+    }
+
+    /* shorter phones */
+    @media (max-width: 600px) and (max-height: 700px) {
+      .hero-cross {
+        margin-top: -24px;
+        margin-bottom: -18px;
+      }
+
+      .hero-names {
+        margin: 8px 0 4px;
+      }
+    }
   </style>
 </head>
 
